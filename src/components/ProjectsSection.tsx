@@ -15,7 +15,7 @@ const projectsData = [
     techStack: ['Next.js', 'TypeScript', 'MongoDB', 'Node.js', 'AI/ML', 'Tailwind CSS'],
     links: {
       github: 'https://github.com',
-      demo: 'https://vouch.example.com',
+      demo: 'https://vouch-m1xm.vercel.app/',
     },
   },
   {
